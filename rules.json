@@ -1170,6 +1170,12 @@
         ]
     },
     "categoryOverrides": {
+        "10032344": {
+            "category": "en:hams",
+            "reason": "This is a honey roasted ham product, not bacon.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
         "10032388": {
             "category": "en:pastrami",
             "reason": "Pastrami is cured beef, not ham.",
@@ -1224,6 +1230,18 @@
             "date": "2026-11-01",
             "confidence": "inferred"
         },
+        "12553541": {
+            "category": "en:milks",
+            "reason": "Benessere Senza lattosio by Granarolo is a lactose-free dairy product (milk), not a salad dressing.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "12669899": {
+            "category": "en:quarks",
+            "reason": "Quark is a fresh dairy product distinct from cream cheese; en:quarks appears in its own categories.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
         "13356194": {
             "category": "en:pizzas",
             "reason": "A chicken pizza is a prepared pizza, not plain bread.",
@@ -1234,6 +1252,12 @@
             "category": "en:canned-tunas",
             "reason": "Tuna crumbs in sunflower oil are canned tuna, not a breakfast bar.",
             "date": "2026-10-01",
+            "confidence": "inferred"
+        },
+        "17452557": {
+            "category": "en:avocados",
+            "reason": "Avocado is a fruit/vegetable, not a fat or paraffin oil; it should be filed under avocados.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "17728441": {
@@ -1482,6 +1506,12 @@
             "date": "2026-10-01",
             "confidence": "inferred"
         },
+        "20188214": {
+            "category": "en:confectioneries",
+            "reason": "Apricot with almond is a dried fruit/nut confection, not specifically a Christmas sweet category that constrains to a single food form.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
         "20192198": {
             "category": "en:cereal-flakes",
             "reason": "Spelt flakes filed under clementines.",
@@ -1524,6 +1554,12 @@
             "date": "2026-10-01",
             "confidence": "inferred"
         },
+        "20205294": {
+            "category": "en:pork-preparations",
+            "reason": "Product is pork neck herb steaks, not matured Gouda cheese.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
         "20211264": {
             "category": "en:stews",
             "reason": "Pichelsteiner stew is not canned cabbage.",
@@ -1560,6 +1596,12 @@
             "date": "2026-10-01",
             "confidence": "inferred"
         },
+        "20236618": {
+            "category": "en:lentils",
+            "reason": "Product is organic lentils; the filed category is a non-constraining plant-based foods and beverages bucket.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
         "20241193": {
             "category": "en:roasted-cashew-nuts",
             "reason": "en:bulk is a non-constraining label tag; roasted cashews fit en:roasted-cashew-nuts.",
@@ -1590,10 +1632,22 @@
             "date": "2026-10-01",
             "confidence": "inferred"
         },
+        "20251215": {
+            "category": "en:sandwiches",
+            "reason": "Product name says 'wrap' (chicken cheese), not a ham-and-cheese sandwich; wraps are a different food form.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
         "20259730": {
             "category": "en:protein-powders",
             "reason": "Protein powder drink filed under non-constraining en:proteinas.",
             "date": "2026-10-01",
+            "confidence": "inferred"
+        },
+        "20260972": {
+            "category": "en:biscuits",
+            "reason": "Mini donut cookies are biscuits/cookies, not doughnuts; drop-cookies tag in the category list confirms this.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "20271398": {
@@ -1624,6 +1678,12 @@
             "category": "en:pastries",
             "reason": "Sweet coffee pastries are not savoury vegetable empanadas.",
             "date": "2026-10-01",
+            "confidence": "inferred"
+        },
+        "20278960": {
+            "category": "en:celery",
+            "reason": "Selleriesalat Bio is a celery salad (prepared dish), not simply canned celery.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "20285210": {
@@ -2172,6 +2232,12 @@
             "date": "2026-11-01",
             "confidence": "inferred"
         },
+        "29003297": {
+            "category": "en:olives",
+            "reason": "Hojiblanca olives are a food product but are filed under beverages/hot-beverages which is incorrect; they should be under olives.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
         "29007400": {
             "category": "en:dessert-sauces",
             "reason": "Vanilla dessert sauce is not a spice/seasoning (gewuerzmittel).",
@@ -2182,6 +2248,18 @@
             "category": "en:dairy-desserts",
             "reason": "Chocolate cream dessert is not a clafoutis (baked fruit tart).",
             "date": "2026-10-01",
+            "confidence": "inferred"
+        },
+        "29033638": {
+            "category": "en:herbal-teas",
+            "reason": "Rosehip with hibiscus tea bags are filed under plant-based-spreads which is incorrect for a tea product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "29043217": {
+            "category": "en:canned-green-beans",
+            "reason": "Brechbohnen are green/snap beans and should be filed under a more specific bean category rather than the generic canned-plant-based-foods.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "29048960": {
@@ -2749,9 +2827,9 @@
             "confidence": "inferred"
         },
         "00035927": {
-            "category": "en:salmons",
-            "reason": "Wild Alaskan pink salmon. Its only category is the sentinel en:null, so after the sentinel fix it resolves to no bucket at all and would silently leave the swaps index; en:salmons is what the name says.",
-            "date": "2026-08-14",
+            "category": "en:fishes",
+            "reason": "Product is unfiled/null; Wild Alaskan Pink Salmon should be categorized as fish.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "00040617": {
@@ -2827,9 +2905,9 @@
             "confidence": "inferred"
         },
         "0010389573002": {
-            "category": "en:stuffed-salmon",
-            "reason": "Stuffed salmon. Only category is the sentinel en:null, so post-fix it resolves to no bucket and would leave the index; OFF has an exact node for it.",
-            "date": "2026-08-14",
+            "category": "en:fishes",
+            "reason": "Product is unfiled/null; Stuffed Salmon should be categorized as fish.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0011110016478": {
@@ -2965,9 +3043,9 @@
             "confidence": "inferred"
         },
         "0011162102891": {
-            "category": "en:fish-breaded-frozen",
-            "reason": "Breaded pollock fish sticks filed under SURIMI, which is a fish paste product. The Alaska pollock nuggets in this same batch show the right node.",
-            "date": "2026-08-14",
+            "category": "en:fish-preparations",
+            "reason": "Breaded fish sticks are fish preparations, not surimi (imitation seafood).",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0011206000350": {
@@ -3037,9 +3115,9 @@
             "confidence": "inferred"
         },
         "0014500009913": {
-            "category": "en:frozen-vegetables",
-            "reason": "A frozen broccoli and cauliflower au gratin bake filed under `en:protein` — a nutrient label, not a food type, and the second time that bucket has turned up.",
-            "date": "2026-08-14",
+            "category": "en:vegetables",
+            "reason": "Broccoli & cauliflower au gratin is a vegetable dish, not filed under the non-constraining en:protein tag.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0014500094346": {
@@ -3175,9 +3253,9 @@
             "confidence": "inferred"
         },
         "0023000351453": {
-            "category": "en:sauerkrauts",
-            "reason": "Shredded sauerkraut filed under SALTED SNACKS. The identically-named Silver Floss kraut in this same batch is on en:sauerkrauts.",
-            "date": "2026-08-14",
+            "category": "en:fermented-vegetables",
+            "reason": "Shredded sauerkraut is a fermented vegetable product, not a salted snack.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0023700061560": {
@@ -3205,9 +3283,9 @@
             "confidence": "inferred"
         },
         "0024426017114": {
-            "category": "en:microwave-meals",
-            "reason": "Pepperoni pizza stuffed pockets filed under `en:products-without-gluten` — a dietary property, not a food type. Unlike the earlier ancient-grains row I abstained on, this name says exactly what the product is, so a target is available.",
-            "date": "2026-08-14",
+            "category": "en:pizzas",
+            "reason": "A pepperoni pizza stuffed pocket is a pizza-type product, not simply a gluten-free diet category.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "00246545": {
@@ -3253,9 +3331,9 @@
             "confidence": "inferred"
         },
         "0027241594297": {
-            "category": "en:breaded-fish",
-            "reason": "Cornmeal crusted FISH STICKS filed under SURIMI, a fish paste. Second product with this exact defect after Mrs. Paul’s.",
-            "date": "2026-08-14",
+            "category": "en:fish-preparations",
+            "reason": "Cornmeal crusted fish sticks are fish preparations, not surimi.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0027331032111": {
@@ -3313,9 +3391,9 @@
             "confidence": "inferred"
         },
         "0028400768528": {
-            "category": "en:corn-snacks",
-            "reason": "Funyuns filed under BREADED ONION RINGS. They are an extruded corn snack shaped like a ring, not a battered vegetable.",
-            "date": "2026-08-14",
+            "category": "en:crisps",
+            "reason": "Funyuns are onion-flavored corn snack rings, not frozen breaded onion rings.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0028800290001": {
@@ -3829,9 +3907,9 @@
             "confidence": "inferred"
         },
         "0049705310625": {
-            "category": "en:dry-pastas",
-            "reason": "A box of dry CAVATAPPI filed under PASTA DISHES — the ingredient filed as the prepared meal.",
-            "date": "2026-08-14",
+            "category": "en:pastas",
+            "reason": "Cavatappi is a dry pasta, not a prepared pasta dish.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0049705544549": {
@@ -3967,9 +4045,9 @@
             "confidence": "inferred"
         },
         "00644310": {
-            "category": "en:sodas",
-            "reason": "A sparkling apple-cider-vinegar BEVERAGE filed under VINEGARS, the condiment. Its Trader Joe’s sibling in this batch is on en:sodas. Note the override moves only compared_to_category, so the en:vinegars TAG — and with it the not-applicable…",
-            "date": "2026-08-14",
+            "category": "en:beverages",
+            "reason": "This is a sparkling beverage, not a vinegar condiment.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0065651023143": {
@@ -4201,9 +4279,9 @@
             "confidence": "inferred"
         },
         "0072700000994": {
-            "category": "en:cereal-flours",
-            "reason": "MATZO MEAL — ground matzo used like a flour or crumb — filed under CAKE MIXES.",
-            "date": "2026-08-14",
+            "category": "en:baking-mixes",
+            "reason": "Matzo meal is a baking ingredient/mix, not a cake mix specifically.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0072718100747": {
@@ -4687,9 +4765,9 @@
             "confidence": "inferred"
         },
         "00975605": {
-            "category": "en:dried-fruits",
-            "reason": "Apple blueberry FRUIT LEATHER filed under PUFFED SALTY SNACKS — sweet under savoury, and the same call as the Black Forest fruit strips.",
-            "date": "2026-08-14",
+            "category": "en:fruit-snacks",
+            "reason": "Fruit leather wrap is a sweet fruit snack, not a puffed salty snack.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0099482424534": {
@@ -4723,9 +4801,9 @@
             "confidence": "inferred"
         },
         "0099482527006": {
-            "category": "en:almond-based-drinks",
-            "reason": "Original ALMOND non-dairy beverage filed under FRUIT AND MILK BEVERAGES, a dairy node, on a product whose name says non-dairy.",
-            "date": "2026-08-14",
+            "category": "en:plant-based-beverages",
+            "reason": "Almond milk is a plant-based beverage, not a fruit-and-milk beverage.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0099482527433": {
@@ -4771,9 +4849,9 @@
             "confidence": "inferred"
         },
         "0193476002743": {
-            "category": "en:muffins-mix",
-            "reason": "Blueberry muffin MIX filed under BLUEBERRY MUFFINS, the finished food. Fourth mix-filed-as-dish in two batches.",
-            "date": "2026-08-14",
+            "category": "en:baking-mixes",
+            "reason": "Blueberry muffin mix is an unbaked mix, not a finished blueberry muffin.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0193908007193": {
@@ -4855,9 +4933,9 @@
             "confidence": "inferred"
         },
         "0207202804997": {
-            "category": "en:guacamoles",
-            "reason": "GUACAMOLE filed under HERBS AND SPICES.",
-            "date": "2026-08-14",
+            "category": "en:dips",
+            "reason": "Guacamole is an avocado-based dip, not an herb or spice.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0211748117916": {
@@ -4963,9 +5041,9 @@
             "confidence": "inferred"
         },
         "0637273000200": {
-            "category": "en:sandwiches",
-            "reason": "A pepperoni and cheese ROLL filed under `en:food`. Thirteenth appearance of that bucket.",
-            "date": "2026-08-14",
+            "category": "en:breads",
+            "reason": "A pepperoni and cheese roll is a bread/pastry product; en:food is a non-constraining bucket.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0638031301041": {
@@ -5425,15 +5503,15 @@
             "confidence": "inferred"
         },
         "0810609020244": {
-            "category": "en:microwave-meals",
-            "reason": "An eggplant curry with steamed rice filed under NON DAIRY FERMENTED FOODS.",
-            "date": "2026-08-14",
+            "category": "en:meals",
+            "reason": "Indian eggplant curry with rice is a prepared meal, not a non-dairy fermented food.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0811288030074": {
-            "category": "en:caramel-stuffed-wafers",
-            "reason": "A Daelmans STROOPWAFEL filed under PUFFED SALTY SNACKS MADE FROM MAIZE WITH PEANUTS, while two other Daelmans stroopwafels in this same batch are on the caramel-wafer node.",
-            "date": "2026-08-14",
+            "category": "en:biscuits-and-cakes",
+            "reason": "A stroopwafel is a sweet waffle biscuit, not a puffed salty maize snack with peanuts.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0814784029832": {
@@ -5629,9 +5707,9 @@
             "confidence": "inferred"
         },
         "0850021228446": {
-            "category": "en:chocolate-candies",
-            "reason": "Chocolate covered CACAO BEANS filed under LEGUMES & BEANS. Cacao beans are seeds of a fruit, not pulses, and this one is coated in chocolate.",
-            "date": "2026-08-14",
+            "category": "en:chocolates",
+            "reason": "Product is unfiled; chocolate-covered cacao beans with hazelnut butter is a chocolate confection.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0850023946393": {
@@ -5953,9 +6031,9 @@
             "confidence": "inferred"
         },
         "0860002765228": {
-            "category": "en:plant-based-spreads",
-            "reason": "COCONUT SPREAD filed under dairy BUTTERS.",
-            "date": "2026-08-14",
+            "category": "en:spreads",
+            "reason": "Coconut spread is a plant-based spread, not a dairy butter.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0860003770160": {
@@ -6073,9 +6151,9 @@
             "confidence": "inferred"
         },
         "4056489487319": {
-            "category": "en:chickpea-pasta",
-            "reason": "Organic chickpea RISONI — a pasta — filed under en:pulses, the raw legume.",
-            "date": "2026-08-14",
+            "category": "en:pastas",
+            "reason": "Chickpea risoni is a pasta product, not a pulse/legume category.",
+            "date": "2026-12-02",
             "confidence": "inferred"
         },
         "0609249920225": {
@@ -37846,6 +37924,2064 @@
             "category": null,
             "reason": "Essential oil is not a tea or food.",
             "date": "2026-11-01",
+            "confidence": "inferred"
+        },
+        "0810607024657": {
+            "category": "en:popcorn",
+            "reason": "Kettle corn is popped corn, not corn chips.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0044064918543": {
+            "category": "en:ground-coffees",
+            "reason": "Cafe Du Monde is a ground chicory coffee, not whole coffee beans.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0027331331122": {
+            "category": "en:tortillas",
+            "reason": "Gluten-free tortilla wraps are tortillas, not breads.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0076410906171": {
+            "category": "en:crackers",
+            "reason": "Peanut butter sandwich crackers are crackers, not sweet biscuits; en:crackers is more accurate than en:biscuits.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0041800479108": {
+            "category": "en:fruit-juices",
+            "reason": "Welch's variety juice is a fruit-based juice drink, better categorized under en:fruit-juices than en:sweetened-beverages.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0013971004830": {
+            "category": "en:fruit-chips",
+            "reason": "Bare Baked Crunchy is a fruit chip product, not a savoury potato/corn crisp; en:fruit-chips is more accurate.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0850074802440": {
+            "category": "en:coffees",
+            "reason": "French Vanilla Protein Coffee is a coffee beverage product, not a dietary supplement; en:coffees is more appropriate.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0028400721103": {
+            "category": "en:crisps",
+            "reason": "Sun Chips are multigrain crisps, not corn chips.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0854198004193": {
+            "category": "en:bars",
+            "reason": "The product name indicates a bar (Peanut Butter Chocolate Chip bar), not a nut butter spread.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0190104088070": {
+            "category": "en:crackers",
+            "reason": "A cracker product should be under crackers, not the generic appetizers bucket.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0049508251316": {
+            "category": "en:crackers",
+            "reason": "Pretzel crisps are a cracker/pretzel snack, not a generic appetizer category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0846548086546": {
+            "category": "en:confectioneries",
+            "reason": "Yogurt-covered fruit snacks are confectioneries, not yogurts.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0028400799973": {
+            "category": "en:crisps",
+            "reason": "Cheetos Puffs are salty snack crisps/puffs, not appetizers.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0731216104953": {
+            "category": "en:tortillas",
+            "reason": "Flour tortillas are a flatbread/tortilla product, not standard bread.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0044700094457": {
+            "category": "en:meals",
+            "reason": "This is a multi-component snack tray (turkey, cheese, crackers), not simply a turkey product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0070617000625": {
+            "category": "en:crisps",
+            "reason": "Barbara's cheese puffs are a salty snack, not a cheese product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0850010279381": {
+            "category": "en:fats",
+            "reason": "Beef tallow is a rendered fat/cooking fat, not a beef preparation/meat product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0085239115312": {
+            "category": "en:bars",
+            "reason": "A cookie dough snack bar is better categorized as a snack bar rather than a nut bar.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0048696001529": {
+            "category": "en:meat-analogues",
+            "reason": "Soy chorizo is a vegetarian meat substitute, not actual meat.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0691535206014": {
+            "category": "en:protein-bars",
+            "reason": "Vegan Slim is a protein/nutrition bar, not a chocolate candy.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0030000623619": {
+            "category": "en:syrups",
+            "reason": "Pancake syrup is a flavored syrup, not a simple (plain sugar) syrup.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0016000139770": {
+            "category": "en:baking-mixes",
+            "reason": "A brownie mix is a baking mix, not a cooking helper.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0030100130017": {
+            "category": "en:crackers",
+            "reason": "Club Extra Buttery is a savory cracker, not a sweet biscuit; it belongs under crackers.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0747479102117": {
+            "category": "en:sauces",
+            "reason": "Rao's Creamy Roasted Garlic is a pasta sauce, not pasta itself.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0888849017645": {
+            "category": "en:crackers",
+            "reason": "Quest Cheese Crackers are crackers, not a snacks variety pack.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0854092006866": {
+            "category": "en:beverages",
+            "reason": "Matcha Latte is a ready-to-drink beverage, not a protein shake or dietary supplement.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0021908136813": {
+            "category": "en:biscuits-and-cakes",
+            "reason": "Mini cookies 'n' creme are cookies/biscuits, not a generic cereals-and-their-products category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0078742118406": {
+            "category": "en:broths",
+            "reason": "Chicken broth is a broth, not a canned soup; it is filed under en:canned-soups but is a cooking liquid/broth.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0033844001810": {
+            "category": "en:spices",
+            "reason": "Cajun style seasoning by Kingsford is a spice/seasoning blend, not a vanilla flavoring as the filed category implies.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810979007951": {
+            "category": "en:flavors",
+            "reason": "Crystallized lemon is a flavoring/food additive, not a flavored syrup or beverage base in the traditional sense; en:flavors from its own category list is more appropriate.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0049900272681": {
+            "category": "en:buttermilks",
+            "reason": "Reduced fat cultured buttermilk is buttermilk, not a plain milk; it should be under en:buttermilks.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0794522735211": {
+            "category": "en:teas",
+            "reason": "Matcha Latte by TAZO is a tea-based beverage, not an IPA beer.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810090992426": {
+            "category": "en:fruit-bars",
+            "reason": "Fiber mini fruit bar is a fruit/cereal bar, not a confectionery.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0041196466423": {
+            "category": "en:broths",
+            "reason": "Beef broth is a broth/stock, not a soup; it is filed under en:soups which typically holds ready-to-eat soups.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0194346252329": {
+            "category": "en:nuts",
+            "reason": "Raw whole Brazil nuts are plain nuts, not a mixed nuts and dried fruits product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0855868002273": {
+            "category": "en:pies",
+            "reason": "Chicken pot pie is a pie/baked meal, not a soup, and should not be filed under canned-soups.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0813694026566": {
+            "category": "en:flavoured-soft-drinks",
+            "reason": "Bai Molokai Coconut is a flavored water/juice drink, not coconut water.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810116123506": {
+            "category": "en:sodas",
+            "reason": "PRIME Strawberry Banana is a carbonated soft drink/soda, not a flavored water.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0023700063069": {
+            "category": "en:chicken-nuggets",
+            "reason": "Lightly breaded chicken nuggets are nuggets, not plain cooked chicken; en:chicken-nuggets is a more accurate category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0850072501055": {
+            "category": "en:nuts",
+            "reason": "Product is a roasted mixed nuts blend, not specifically almonds.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0021131501112": {
+            "category": "en:frozen-meals-with-meat",
+            "reason": "Chicken pot pie is a frozen meal, not a bread.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0027331322519": {
+            "category": "en:tortillas",
+            "reason": "Keto tortilla wraps are tortillas, not generic flatbreads.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0025000040863": {
+            "category": "en:lemonade",
+            "reason": "Simply Lemonade with Strawberry is a lemonade, not a soda.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0194346484447": {
+            "category": "en:chicken-nuggets",
+            "reason": "Chicken Bites are a prepared/breaded chicken product, not raw whole chickens.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0078742429724": {
+            "category": "en:lasagne",
+            "reason": "Lasagna is a finished pasta dish, not dry pasta; filed under en:pastas is cross-form.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0852605008581": {
+            "category": "en:tamales",
+            "reason": "This is a tamale product filed under en:bars, which is a cross-form error.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0096619329939": {
+            "category": "en:chicken-and-its-products",
+            "reason": "Chicken Bakes are a prepared chicken product, not raw whole chickens filed under en:chickens.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0879890002605": {
+            "category": "en:crackers",
+            "reason": "Baked rice crackers are crackers/crisps, not appetizers; en:appetizers is a non-constraining bucket.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "00012942": {
+            "category": "en:tamales",
+            "reason": "Chicken & Cheese Tamales are tamales, not sandwiches.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0099482447076": {
+            "category": "en:baking-chips",
+            "reason": "White chocolate baking chips are baking chips, not decorations; en:baking-decorations is a cross-form error.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0800338000099": {
+            "category": "en:dips",
+            "reason": "Queso dip is a dip/sauce product, not a cheese, making en:cheeses a cross-form error.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0021908115412": {
+            "category": "en:bars",
+            "reason": "Lärabar Peanut Butter Cookie is a snack bar, not a biscuit/cookie.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0803813101168": {
+            "category": "en:dietary-supplements",
+            "reason": "Nutritional supplement filed under en:mixtures-of-herbs-and-spices; supplements stay but belong on the supplement shelf. Golden Milk Super Blend is a dietary supplement product, not a food or spice mix.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0011115002056": {
+            "category": "en:spreadable-fats",
+            "reason": "Plant Butter is a plant-based spread, not an animal-based butter; it should not be under en:butters (animal fats).",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0013300603895": {
+            "category": "en:cake-mixes",
+            "reason": "This is a dry cake mix, not a finished shelf-stable dessert.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0021130341054": {
+            "category": "en:canned-chickpeas",
+            "reason": "Garbanzo beans are chickpeas, not common beans (navy/kidney beans).",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0854651003794": {
+            "category": "en:flavored-waters",
+            "reason": "A probiotic strawberry lemonade water is a flavored water, not a plain water.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0072273408869": {
+            "category": "en:canned-chickpeas",
+            "reason": "Garbanzo/chick peas are chickpeas, not common beans.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0849429002420": {
+            "category": "en:sodas",
+            "reason": "Zevia Watermelon is a stevia-sweetened soda, not an energy drink.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "02510125": {
+            "category": "en:canned-legumes",
+            "reason": "Great Northern Beans are dried/packaged legumes, not mixed vegetables.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0851899005764": {
+            "category": "en:broths",
+            "reason": "Ramen broth is a broth/stock, not a canned soup.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0078742369785": {
+            "category": "en:olives",
+            "reason": "Pitted black olives are a vegetable product, not a salted snack.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0038000578731": {
+            "category": "en:waffles",
+            "reason": "Eggo thick and fluffy is a waffle, not a frozen cake or pastry.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810114061466": {
+            "category": "en:ravioli",
+            "reason": "Pepperoni mozzarella ravioli is a filled pasta dish, not a pizza.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0847644009699": {
+            "category": "en:protein-bars",
+            "reason": "The product is specifically a protein bar, not a generic bar; a more precise known tag applies.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0037600807456": {
+            "category": "en:hash",
+            "reason": "Roast beef hash is not a stew; it is a hash dish, a different food form.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0824150404484": {
+            "category": "en:fruit-juices",
+            "reason": "Pomegranate blueberry 100% juice is a fruit juice, not merely a generic plant-based beverage.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0021130473519": {
+            "category": "en:pickles",
+            "reason": "Kosher dill pickle spears are pickles, not salted snacks.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0840024301482": {
+            "category": "en:baby-foods",
+            "reason": "en:organic is a non-constraining property tag, not a food category; the product is a fruit and oat baby food blend.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0041220033980": {
+            "category": "en:canned-legumes",
+            "reason": "Garbanzo beans are chickpeas/legumes, not common beans (kidney/navy/etc.).",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0038000260667": {
+            "category": "en:pancakes",
+            "reason": "Mini pancakes are pancakes, not frozen cakes and pastries.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0852375003021": {
+            "category": "en:fermented-vegetables",
+            "reason": "Kimchi radish is a fermented vegetable side dish, not a salted snack.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0815369010450": {
+            "category": "en:broths",
+            "reason": "Chicken broth is a broth/stock, not a canned soup.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0044000055493": {
+            "category": "en:crackers",
+            "reason": "Triscuit-style Four Cheese & Herb is a savoury cracker, not a sweet biscuit.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0725963004307": {
+            "category": "en:flours",
+            "reason": "All-purpose flour is a flour, not a broad cereals-and-their-products category item — a more specific tag is appropriate.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0897922002492": {
+            "category": "en:agave-syrups",
+            "reason": "Organic blue agave is a sweetener/syrup, not a coconut oil.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0055270962718": {
+            "category": "en:sardines",
+            "reason": "Sardines in water are a specific canned fish product, better categorized under sardines than the broad fishes tag.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0044000032296": {
+            "category": "en:crackers",
+            "reason": "Triscuit crackers are savoury crackers, not sweet biscuits.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0081652081012": {
+            "category": "en:meals",
+            "reason": "Vietnamese rice noodle bowls are noodle meals, not soups.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0030000569368": {
+            "category": "en:breakfast-cereals",
+            "reason": "Oops! All Berries is a breakfast cereal, not a generic cereals-and-their-products entry; the category is too broad/non-constraining.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0673803100262": {
+            "category": "en:butters",
+            "reason": "Butter bars are butter, not a generic fat product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0021130530014": {
+            "category": "en:wheat-flours",
+            "reason": "Enriched bleached wheat flour is a flour, not a generic cereals-and-their-products item.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0044000030131": {
+            "category": "en:crackers",
+            "reason": "Triscuit crackers are crackers/savoury snacks, not sweet biscuits.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0834164001890": {
+            "category": "en:crackers",
+            "reason": "Whole wheat crackers are savoury crackers, not sweet biscuits-and-cakes.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0099482428198": {
+            "category": "en:cream-cheeses",
+            "reason": "Cream cheese is a fresh/cream cheese, not a general hard cheese; though cheeses is acceptable, cream-cheese is more precise—however the broader category is still the same kind, so this is correct.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0072368015248": {
+            "category": "en:canned-legumes",
+            "reason": "Great Northern beans are a type of white bean, not common beans (Phaseolus vulgaris canned-common-beans may overlap but the product itself is correctly a canned legume); filed category is acceptable—correct.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0029700321482": {
+            "category": "en:instant-mashed-potatoes",
+            "reason": "Loaded baked flavored mashed potatoes is a potato product, not mixed vegetables.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0000200000007": {
+            "category": "en:tahini",
+            "reason": "Tahini is a sesame seed paste/oilseed puree, not a nut paste (pâte de noix).",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "00020299": {
+            "category": "en:breads",
+            "reason": "Miche Kg Sourdough is a sourdough bread, not sausage meat.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0011010186691": {
+            "category": "en:breads",
+            "reason": "647 multigrain bread is a sliced bread, not a rusk/crisp toast; en:breads is more appropriate.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0011110017611": {
+            "category": "en:corn-dogs",
+            "reason": "A corn dog is a hot-dog on a stick coated in cornbread batter, not a breaded meat cutlet.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0011110130389": {
+            "category": "en:plantain-chips",
+            "reason": "Plantain strips are a snack chip product, not dried bananas.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0011110628695": {
+            "category": "en:salads",
+            "reason": "Tri-color coleslaw is a salad/side dish, not an appetizer snack.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0011110657824": {
+            "category": "en:sushis",
+            "reason": "California roll is a sushi product, not a seaweed product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0011110854728": {
+            "category": "en:taco-shells",
+            "reason": "Jumbo taco shells are taco shells, not flat tortillas/flatbreads.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "00115292": {
+            "category": "en:sardines-in-olive-oil",
+            "reason": "The product name is Olive Oil but the category chain clearly contains sardines-in-olive-oil; the filing under olive-oil-mixes is wrong for what appears to be sardines in olive oil.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0012000240751": {
+            "category": "en:sodas",
+            "reason": "Baja Cabo Citrus is a citrus soda by Mountain Dew, not a cola.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0021130280865": {
+            "category": "en:breakfast-cereals",
+            "reason": "Shredded wheat is a breakfast cereal, not an extruded cereal.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0021130980604": {
+            "category": "en:garlic",
+            "reason": "Minced garlic is a culinary ingredient, not a salted snack.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0021131301545": {
+            "category": "en:pies",
+            "reason": "Chicken pot pie is a specific meal; en:food is a non-constraining bucket.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0021788808213": {
+            "category": "en:dried-fruits",
+            "reason": "Fruit Bites are dried fruit snacks, not a mixed nuts and dried fruits product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0022000100641": {
+            "category": "en:chewing-gums",
+            "reason": "en:gum is a non-standard, non-constraining tag; chewing-gums is the proper OFF category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0022000102645": {
+            "category": "en:chewing-gums",
+            "reason": "en:gum is a non-standard tag; chewing-gums is the proper OFF category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0022000115737": {
+            "category": "en:chewing-gums",
+            "reason": "en:gum is a non-standard tag; chewing-gums is the proper OFF category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0022000293305": {
+            "category": "en:chewing-gums",
+            "reason": "en:gum is a non-standard tag; chewing-gums is the proper OFF category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "00260770": {
+            "category": "en:cottage-cheeses",
+            "reason": "Cottage cheese is a fresh cheese, not a cheese spread.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0027331032326": {
+            "category": "en:tortillas",
+            "reason": "Flour tortillas are tortillas, not generic wheat flatbreads.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0027331033224": {
+            "category": "en:tortillas",
+            "reason": "Flour tortilla is a tortilla, not a white bread.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0027331320546": {
+            "category": "en:tortillas",
+            "reason": "Spinach & Herbs Tortilla Wraps are tortillas/wraps, not vegetarian wraps (a non-food-form tag).",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0028000223021": {
+            "category": "en:noodles",
+            "reason": "Indian masala noodles are noodles; en:Indian is a non-constraining cuisine tag.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "00292030": {
+            "category": "en:drink-mixes",
+            "reason": "Orange squash is a dilutable soft drink concentrate, not a vegetable squash product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0030223063155": {
+            "category": "en:salads",
+            "reason": "Avocado ranch salad is a fresh salad, not a brick sheet or cereal product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0030703023167": {
+            "category": "en:potato-salads",
+            "reason": "Potato Salad is a prepared salad dish, not a raw potato.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0031000009892": {
+            "category": "en:breakfasts",
+            "reason": "A bacon breakfast bowl is a prepared breakfast meal, not a breakfast biscuit.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0031146050130": {
+            "category": "en:instant-noodles",
+            "reason": "Shin Ramyun is an instant noodle product, not a licensed-products category item (non-constraining bucket).",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0032601900489": {
+            "category": "en:salads",
+            "reason": "Baby arugula is a fresh leafy green, not a pickled vegetable.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0033157500031": {
+            "category": "en:tomato-sauces",
+            "reason": "The filed tag 'en:tomate-sauces' is a non-standard misspelling; the correct tag is en:tomato-sauces.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0034000000982": {
+            "category": "en:candies",
+            "reason": "Filed under a non-English/non-standard tag 'en:caramelos'; the product is candy/sour sweets.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0035751118360": {
+            "category": "en:doughnuts",
+            "reason": "Blueberry Cheesecake donuts are doughnuts, not breakfast biscuits with chocolate.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0036800487703": {
+            "category": "en:potato-crisps",
+            "reason": "Filed under a French-language tag; the product is potato crisps best filed under en:potato-crisps.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0037000204442": {
+            "category": "en:dietary-supplements",
+            "reason": "Nutritional supplement filed under en:cocoa-powder-for-beverages-with-sugar; supplements stay but belong on the supplement shelf. Chocolate peanut butter protein powder is a nutritional/protein supplement, not a cocoa powder for beverages.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "00395090": {
+            "category": "en:green-beans",
+            "reason": "The product is a vegetable (French green beans), not acid gummy candy.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0041190068869": {
+            "category": "en:biscuits",
+            "reason": "Graham crackers are biscuits/crackers, not diet crispy biscuits (a different/non-constraining subcategory mismatch — the diet-crispy-biscuit tag implies reduced-fat diet biscuits, but these are standard graham crackers).",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0041190413645": {
+            "category": "en:frozen-vegetables",
+            "reason": "Chopped frozen spinach is a plain frozen vegetable, not a frozen meat and vegetable mix.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0041192102271": {
+            "category": "en:breakfast-cereals",
+            "reason": "A blueberry breakfast cereal is not a mixed cereal flake product; en:breakfast-cereals is more accurate.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0041220177400": {
+            "category": "en:seeds",
+            "reason": "Chia seeds are filed under a diet/gluten-free non-constraining bucket; en:seeds is the correct food category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0041220673704": {
+            "category": "en:ground-turkey",
+            "reason": "Ground turkey breast is a specific poultry product; en:meats is too broad and non-constraining.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0041250939825": {
+            "category": "en:crackers",
+            "reason": "Saltine crackers are savoury crackers, not sweet biscuits or breakfast crackers.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0041331021593": {
+            "category": "en:beverages",
+            "reason": "Piña colada mix is a non-alcoholic cocktail mixer, not an alcoholic beverage.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0041415243057": {
+            "category": "en:breakfast-cereals",
+            "reason": "Bran Flakes is a breakfast cereal, not a raw cereal bran ingredient.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0041618501985": {
+            "category": "en:avocado-oils",
+            "reason": "Filed under the non-constraining tag en:oil; en:avocado-oils (present in its category list) is the correct specific tag.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0041780353108": {
+            "category": "en:puffed-snacks",
+            "reason": "Cheese curls are puffed/extruded snacks, not vegetable fritters.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "00433174": {
+            "category": "en:leaf-vegetables",
+            "reason": "Greens are leaf vegetables, not cabbages specifically.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0044000038182": {
+            "category": "en:salty-snacks",
+            "reason": "Pretzels and cheese is a salty snack, not a cheese croquette.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0044082001005": {
+            "category": "en:dietary-supplements",
+            "reason": "Nutritional supplement filed under en:proteínas; supplements stay but belong on the supplement shelf. Pure peanut protein powder is a nutritional/protein supplement.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0044500004328": {
+            "category": "en:turkey-and-its-products",
+            "reason": "Herb smoked turkey breast is a processed turkey product, not a whole turkey.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0047495610574": {
+            "category": "en:bars",
+            "reason": "A fig bar is a bar/bar snack, not a wholemeal wheat biscuit.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "00479318": {
+            "category": "en:sausages",
+            "reason": "No Pigs Under Blankets is a sausage product, not a sandwich.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0048121276225": {
+            "category": "en:english-muffins",
+            "reason": "English muffins are bread products, not pastries.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0048564060030": {
+            "category": "en:tortillas",
+            "reason": "Corn tortillas are tortillas, not generic flatbreads.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0049646910014": {
+            "category": "en:pickled-vegetables",
+            "reason": "Pickled okra is a pickled vegetable, not a raw okra product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0074265002192": {
+            "category": "en:pulses",
+            "reason": "Whole lentils are a legume/pulse, not a mixed vegetable product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "00743457": {
+            "category": "en:sodas",
+            "reason": "Ginger beer is a carbonated soft drink, not a non-alcoholic beer.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0074682300345": {
+            "category": "en:fruit-based-foods",
+            "reason": "This is a guava/dragon fruit juice product, not a yellow kiwifruit.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0074699010237": {
+            "category": "en:wonton",
+            "reason": "Won ton wrappers are pasta wrappers/sheets, not stuffed ravioli-style dumplings.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0074706040011": {
+            "category": "en:breads",
+            "reason": "Honey bagelettes are baked bread products, not farming products.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0075278950050": {
+            "category": "en:corn-dogs",
+            "reason": "Corn dogs are breaded sausages on a stick, a distinct prepared food form rather than raw sausages.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0077232048056": {
+            "category": "en:chewing-gums",
+            "reason": "Dubble Bubble is chewing gum, filed under en:chewing-gum which is singular but the correct category tag is en:chewing-gums.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "00776554": {
+            "category": "en:meals",
+            "reason": "Indian Favourites Menu to Share is a prepared meal, not oat flakes or breakfast cereal.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0078742085494": {
+            "category": "en:crackers",
+            "reason": "Oyster crackers are savoury crackers, not sweet biscuits-and-cakes.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0078742100166": {
+            "category": "en:mayocoba-beans",
+            "reason": "Mayocoba beans are not common/navy beans; a more specific correct tag exists in the product's own category list.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0078742431109": {
+            "category": "en:garlic",
+            "reason": "Minced garlic is a culinary vegetable product, not a salted snack.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0078858520322": {
+            "category": "en:tortillas",
+            "reason": "Carb Cutting Flour Tortillas are tortillas, not Mexican dinner mixes.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0079200051709": {
+            "category": "en:candies",
+            "reason": "Chewy Fusions are chewy candy, not chewing gum.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0079228453196": {
+            "category": "en:canned-meals",
+            "reason": "Chili no beans is a food product filed under the non-constraining en:food bucket.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "00808651": {
+            "category": "en:salami",
+            "reason": "Uncured salami snacker is a meat product, not a dairy variety pack.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "00809818": {
+            "category": "en:ground-beef",
+            "reason": "Minced Beef is raw ground beef, not a beef dish or prepared meal.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "00813143": {
+            "category": "en:salted-snacks",
+            "reason": "Shrimp Chips are a snack product, not a freeze-dried food.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0081652087915": {
+            "category": "en:plant-based-milk-alternatives",
+            "reason": "Coconut Milk Drink is a beverage, not a cooking cream; en:coconut-milks-and-creams groups it with creams for cooking rather than drinks.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0081864002560": {
+            "category": "en:nut-butters",
+            "reason": "Peanut butter is a nut butter, not a vegetable fat.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0085239041215": {
+            "category": "en:nut-butters",
+            "reason": "Almond butter is a nut butter, not a vegetable fat.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0085239173954": {
+            "category": "en:cheddar-cheese",
+            "reason": "Fine Cut Sharp Cheddar is a cheddar cheese, not a grated cheese — it appears as shredded/cut cheddar rather than a generic grated cheese.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0086003005143": {
+            "category": "en:flavoured-soft-drinks",
+            "reason": "This is a double-strength cordial/squash concentrate, not a carbonated soft drink; it's filed under blackcurrant-soft-drinks which fits carbonated sodas listed in its categories.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0086581019402": {
+            "category": "en:biscuits",
+            "reason": "The filed category 'biscuit-cookie-vitamins-and-chemical-elements-content-guaranteed' is a non-constraining property tag; en:biscuits is the correct food category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0089094036669": {
+            "category": "en:protein-drinks",
+            "reason": "'en:protein-drink' is a non-standard singular tag; the correct well-known OFF tag is en:protein-drinks.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "00900911": {
+            "category": "en:lettuces",
+            "reason": "Little Gem Lettuce is a type of lettuce, not romaine/cos lettuce specifically.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0092227590143": {
+            "category": "en:prepared-meats",
+            "reason": "Chicken sticks are a prepared meat product; 'prepared-alternate-meats' implies meat alternatives which is incorrect for real chicken.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "01231021": {
+            "category": "en:potato-dishes",
+            "reason": "'en:potato' is a raw ingredient tag, not a dish category; goose fat roast potatoes are a prepared potato dish.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0208835037912": {
+            "category": "en:chicken-preparations",
+            "reason": "Sauté de poulet (sautéed chicken) is a chicken preparation/meal, not raw chicken thighs.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0209856019680": {
+            "category": "en:gratins",
+            "reason": "Gratin Méditerranéen is a Mediterranean vegetable gratin, not a potato gratin.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0217638032017": {
+            "category": "en:chicken-cutlets",
+            "reason": "La Belle Escalope is a specific chicken cutlet product, too broad under the general poultries category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "03280638": {
+            "category": "en:sweet-potato-fries",
+            "reason": "The product is sweet potato fries, not sweet potato crisps; fries and crisps are different forms.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0400006426437": {
+            "category": "en:coffees",
+            "reason": "A hazelnut-flavored freeze-dried coffee is not specific to Colombian coffees; however the broader issue is the product is a flavored instant coffee, better filed under en:coffees or en:instant-coffees.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0606541698043": {
+            "category": "en:crackers",
+            "reason": "Himalayan salt crackers are savoury crackers, not sweet biscuits-and-cakes.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0613008719296": {
+            "category": "en:fruit-juice-drinks",
+            "reason": "Grapeade fruit juice cocktail is a fruit juice drink, not filed under a proper EN category; jugos-de-fruta is a non-standard tag.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0631177201251": {
+            "category": "en:pinto-beans",
+            "reason": "Pinto beans are legumes, not seeds; they should be filed under a legumes/beans category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0637913261480": {
+            "category": "en:durum-wheat-pasta",
+            "reason": "Calamarata is a dried durum wheat pasta shape, not fresh pasta.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0648505017507": {
+            "category": "en:extra-virgin-olive-oils",
+            "reason": "The product is an extra virgin olive oil; en:oil is a non-constraining bucket.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0652498001108": {
+            "category": "en:apple-ciders",
+            "reason": "Pasteurized Apple Cider is a non-alcoholic juice drink, not an alcoholic cider.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0658325545623": {
+            "category": "en:protein-bars",
+            "reason": "The product is labeled a protein/snack bar, not a cereal bar (barras de cereal).",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0664164104099": {
+            "category": "en:muesli",
+            "reason": "Morning Rounds Muesli is a breakfast cereal/muesli product, not a bread roll.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0670433093100": {
+            "category": "en:ground-chicken",
+            "reason": "The product is ground chicken, not whole organic chicken.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0671635710246": {
+            "category": "en:fruit-jams",
+            "reason": "Apricot fruit spread is a jam/fruit spread, not a honey and royal jelly mixture.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0673367932279": {
+            "category": "en:buns",
+            "reason": "Vegetable Mushroom Bun is a filled bun/dumpling, not a frozen sautéed vegetable mix.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0679844109578": {
+            "category": "en:pancakes",
+            "reason": "Buttermilk pancakes are pancakes, not cakes.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0679948101232": {
+            "category": "en:cauliflowers",
+            "reason": "Cauliflower rice is a cauliflower product, not a leaf vegetable; also canned cauliflower is close but the leaf-vegetables tag is wrong.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0681131151214": {
+            "category": "en:clam-chowder",
+            "reason": "Clam chowder is a seafood-based soup, not pistou soup.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0682830402003": {
+            "category": "en:biscuits-and-cakes",
+            "reason": "Chocolate bear graham crackers are biscuits/cookies, not cocoa products.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0688267571930": {
+            "category": "en:coconut-oils",
+            "reason": "Coconut oil is an oil/fat, not a coconut butter; the product's own category list includes en:coconut-oils which is more accurate.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0705632916414": {
+            "category": "en:nut-butters",
+            "reason": "Callow's Peanut Butter is a nut butter, not ice cream.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0717887652672": {
+            "category": "en:breads",
+            "reason": "Croissant slice bread is a bread product, not a traditional croissant viennoiserie.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0719283267344": {
+            "category": "en:sweeteners",
+            "reason": "Stevia extract is a sweetener/sugar substitute, not a sugar; en:sweeteners is more accurate.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0721355002067": {
+            "category": "en:garlic",
+            "reason": "Minced garlic is a vegetable/culinary ingredient, not a salted snack.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0722252068767": {
+            "category": "en:energy-bars",
+            "reason": "CLIF Chocolate Chip is an energy/nutrition bar, not a chocolate product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0725341666639": {
+            "category": "en:non-alcoholic-beverages",
+            "reason": "Margarita mix is a non-alcoholic mixer, not an alcoholic beverage itself.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0729389558208": {
+            "category": "en:spices-and-seasonings",
+            "reason": "HistaFix is a seasoning/spice mix (Gewürzmittel), not a gratin meal.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0793573909947": {
+            "category": "en:nuts",
+            "reason": "Almond ginger is a nut-based snack/butter product, not a vegetable fat.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810003781826": {
+            "category": "en:snacks",
+            "reason": "Edamame snacks are a salty snack, not a snacks variety pack.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810011190696": {
+            "category": "en:pancake-mixes",
+            "reason": "This is a dry waffle and pancake mix, not a finished stuffed waffle.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810018830410": {
+            "category": "en:teas",
+            "reason": "Peach Tea is a tea beverage, not a dietary supplement.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810036561815": {
+            "category": "en:syrups",
+            "reason": "Pancake syrup is a flavoured syrup, not a simple (plain sugar) syrup.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810085410294": {
+            "category": "en:canned-meals",
+            "reason": "White chicken chili is a meat-based meal, not a vegetable soup.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810090752617": {
+            "category": "en:waffles",
+            "reason": "Homestyle Waffles are waffles, not a breakfast cereal.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810090753263": {
+            "category": "en:breakfast-cereals",
+            "reason": "A banana pudding oat shake mix is closer to a breakfast cereal/oat product, but the fortified cereal tag is a reasonable fit; however the product is an oat-based shake mix rather than a cereal — still the best available tag is…",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810114062197": {
+            "category": "en:pasta-in-sauce",
+            "reason": "Pappardelle beef short rib is a pasta-in-sauce dish, not a lasagne.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810125974731": {
+            "category": "en:sports-drinks",
+            "reason": "Electrolyte drink mix is a hydration/sports drink mix, not a sweetener variety pack.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810159832762": {
+            "category": "en:spices-and-seasonings",
+            "reason": "Taco seasoning is a spice blend, not a gravy.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810197250580": {
+            "category": "en:protein-bars",
+            "reason": "MRE Bar is a protein bar, not a barritas variety pack category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810203630009": {
+            "category": "en:beef-sticks",
+            "reason": "Chili lime beef stick is a beef snack stick, not a shrimp croquette.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810208890125": {
+            "category": "en:dehydrated-broths",
+            "reason": "Instant bone broth is a dehydrated broth product, not a dehydrated soup meal.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0811571019434": {
+            "category": "en:meals",
+            "reason": "Poached eggs and potatoes is an egg-based meal, not a pork meal.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0811660029917": {
+            "category": "en:dehydrated-beverages",
+            "reason": "Zero sugar hydration is a dehydrated beverage powder, not a milkshake preparation.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0812541030770": {
+            "category": "en:crisps",
+            "reason": "Grain free pretzels are a pretzel/crisp snack, not prawn crackers.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0812542005036": {
+            "category": "en:condiments",
+            "reason": "A popcorn seasoning is a condiment/spice mix, not a variety pack.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0813636022397": {
+            "category": "en:creamer",
+            "reason": "The vegan tag is a property tag, not a food category; this product is a non-dairy creamer.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0815074023882": {
+            "category": "en:condiments",
+            "reason": "An artichoke dressing/marinade is a condiment, not a chicken seasoning.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0819525011039": {
+            "category": "en:salty-snacks",
+            "reason": "Grain free pretzels are a salty snack, not assorted chocolates.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0823958750557": {
+            "category": "en:cheeses",
+            "reason": "Blue cheese crumbles are a cheese product; en:fermented-foods is too broad and non-constraining.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0843369101816": {
+            "category": "en:chips-and-fries",
+            "reason": "Plantain chips are a fried snack, not rillettes (a pork spread).",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0850004867150": {
+            "category": "en:dried-products-to-be-rehydrated",
+            "reason": "Beet root powder is a dried/dehydrated product; en:beetroot refers to the raw vegetable, not powder form.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0850016452573": {
+            "category": "en:meals",
+            "reason": "A fish taco bowl is a prepared meal, not simply a frozen fish product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0850017565425": {
+            "category": "en:milks",
+            "reason": "Banana milk is a dairy/milk beverage; en:good is a non-constraining tag.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0850023446503": {
+            "category": "en:seaweed-snacks",
+            "reason": "Brick-sheets is not a standard food category; this is a roasted seaweed snack product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0850030796707": {
+            "category": "en:dietary-supplements",
+            "reason": "Nutritional supplement filed under en:vegetable-based-foods-and-beverages; supplements stay but belong on the supplement shelf. Plant protein powder is a nutritional supplement, not a food product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0850035737057": {
+            "category": "en:spices-and-seasonings",
+            "reason": "Salt & pepper protein seasoning is a seasoning/spice blend, not an orange blossom flavoring.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0850049100441": {
+            "category": "en:protein-bars",
+            "reason": "Brownie Batter is a protein bar (Misfits brand), not properly categorized under the Spanish barras de proteína tag which is non-standard.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0850049883009": {
+            "category": "en:milk-substitutes",
+            "reason": "Vanilla churro appears to be a milk substitute beverage; milsubstitutes is a misspelled non-standard tag.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0850079199408": {
+            "category": "en:meals",
+            "reason": "Beef birria rice bowl is a prepared meal; low-fat-prepared-meals is a property-based non-constraining bucket.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0850079668003": {
+            "category": "en:salsas",
+            "reason": "Salsa is a sauce/condiment, not a dip; en:salsas is more precise.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0850080626184": {
+            "category": "en:seaweed-snacks",
+            "reason": "Soy seaweed is a seaweed snack product, not a ramen soup.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0850416002224": {
+            "category": "en:burritos",
+            "reason": "A grilled chicken and cheddar burrito is a burrito, not a sandwich.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0850803003032": {
+            "category": "en:dietary-supplements",
+            "reason": "Nutritional supplement filed under en:specific-products; supplements stay but belong on the supplement shelf. e-Gel Turbo is a sports energy gel supplement filed under a non-constraining specific-products tag.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0853552003049": {
+            "category": "en:breads",
+            "reason": "Brazilian cheese bread is a baked bread product, not a cheese.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0853762002870": {
+            "category": "en:sweet-snacks",
+            "reason": "Peppermint bites are sweet snacks, not rice desserts specifically.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0868728000364": {
+            "category": "en:noodles",
+            "reason": "Tofu noodles are a pasta/noodle product, not a meat product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0870001000381": {
+            "category": "en:nut-butters",
+            "reason": "Almond butter is a nut butter, not a vegetable fat.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0878776009059": {
+            "category": "en:snacks",
+            "reason": "Malabar Mixture is an Indian snack mix but filed under a non-constraining regional tag; en:snacks is more appropriate.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0888109050115": {
+            "category": "en:doughnuts",
+            "reason": "Powdered donuts are doughnuts, not chocolate éclairs.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0889398077531": {
+            "category": "en:tomato-purees",
+            "reason": "Tomato puree with basil is a tomato puree, not a tomato sauce.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0894700001456": {
+            "category": "en:fruit-yogurts",
+            "reason": "Chobani Mango is a flavored yogurt, not whey powder.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0897053001388": {
+            "category": "en:tarts",
+            "reason": "The product is a tart (pastry), not a chocolate-with-almonds candy product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0898999012629": {
+            "category": "en:coconut-waters",
+            "reason": "Coconut water is not a flavoured milk; it should be under en:coconut-waters.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "1000000000021": {
+            "category": "en:gluten-free-pasta",
+            "reason": "Product is sorghum and carrot penne pasta, not corn pasta specifically.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "1002365026021": {
+            "category": "en:prepared-potatoes",
+            "reason": "Baby potatoes with butter sauce are a prepared potato dish, not a raw potato.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "1095163065286": {
+            "category": "en:biscuits",
+            "reason": "Sandwich biscuits with vanilla filling are filled/cream biscuits, not plain wheat biscuits.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "1230000066594": {
+            "category": "en:biscuits",
+            "reason": "The Complete Cookie is a cookie/biscuit product, not a generic sweet snack tag.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "2000000009449": {
+            "category": "en:spring-waters",
+            "reason": "This is a spring water product filed under a non-constraining temporal/archaeological tag.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "2000000009453": {
+            "category": "en:natural-mineral-waters",
+            "reason": "This is a natural mineral water filed under a non-constraining temporal tag.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "2000000020531": {
+            "category": "en:breads",
+            "reason": "This is a gluten-free bread preparation; en:products-without-gluten is a non-constraining dietary tag, not a food category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "2000000050300": {
+            "category": "en:croissants",
+            "reason": "CROISSANT FEUILLETE PREMIUM is a croissant pastry, not an orange sorbet.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "2000000273884": {
+            "category": "en:prepared-bruschetta-toasts",
+            "reason": "This is a prepared bruschetta toast, not a tomato bruschetta spread; the product name and category list indicate a finished bruschetta toast.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "2020000202288": {
+            "category": "en:calf-sweetbread",
+            "reason": "The product is veal sweetbread (ris de veau), not a general veal meat dish; the more specific category appears in its own list.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "2024000309381": {
+            "category": "en:soups",
+            "reason": "Zupa kalafiorowa is cauliflower soup, not frozen mixed diced vegetables.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "2860350024990": {
+            "category": "en:comte",
+            "reason": "Comté is a specific cheese and should be filed under its cheese category, not a generic labeled-products tag.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "2869768016016": {
+            "category": "en:squid",
+            "reason": "Giant squid in brine is a seafood product; the single non-English label tag is too vague and not a food category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "2869768021782": {
+            "category": "en:squid",
+            "reason": "Giant squid in brine is a seafood product; the single non-English label tag is not a proper food category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3021760406427": {
+            "category": "en:chocolate-desserts",
+            "reason": "fr:snacking is a non-constraining bucket; the product is a plant-based chocolate dessert.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3023290025338": {
+            "category": "en:quarks",
+            "reason": "KVARG Stracciatella is a quark/kvarg product, not a cream cheese.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3023290095898": {
+            "category": "en:kefir",
+            "reason": "The product is a kefir drink, not a fresh soft cheese (verse plattekaas).",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3023290620922": {
+            "category": "en:rice-puddings",
+            "reason": "The product is a rice pudding; nl:desserten-en-deeg/pannenkoeken is a non-constraining mixed bucket.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3029330003847": {
+            "category": "en:hot-dog-buns",
+            "reason": "nl:brood/ontbijt is a non-constraining store-section tag; the product is specifically hot-dog buns.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3033491993251": {
+            "category": "en:kefir",
+            "reason": "en:zuivel is a non-constraining dairy bucket; the product is specifically a kefir drink.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3033492039705": {
+            "category": "en:greek-style-yogurts",
+            "reason": "fr:specialites-laitieres is a non-constraining generic dairy tag; the product is a Greek-style dairy dessert.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3038359007217": {
+            "category": "en:basmati-rices",
+            "reason": "fr:feculents is a non-constraining starchy foods bucket; the product is specifically basmati rice.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3038684900511": {
+            "category": "en:salmon-risottos",
+            "reason": "fr:snacking is a non-constraining label tag; the product is a salmon risotto.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3038684906513": {
+            "category": "en:salmon-risottos",
+            "reason": "fr:snacking is a non-constraining label tag; the product is a salmon risotto.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3045320525083": {
+            "category": "en:desserts",
+            "reason": "en:fresh-foods is a non-constraining property bucket; the product is a tarte tatin dessert.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3046920030984": {
+            "category": "en:easter-chocolate-rabbits",
+            "reason": "en:chocolate-rabbits is less specific than en:easter-chocolate-rabbits which already appears in the category list and better describes this Easter product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3073781081466": {
+            "category": "en:cheeses",
+            "reason": "The product is a Boursin cheese appetizer roll; fr:fromages-degustations is a non-constraining tasting/degustation bucket rather than a specific cheese category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3073870001313": {
+            "category": "en:sardines-in-oil",
+            "reason": "Product is sardines in rapeseed oil but filed under peanut oil sardines category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3083680510097": {
+            "category": "en:vegetable-soups",
+            "reason": "Minestrone is a soup/meal, not an unprepared/unprocessed frozen vegetable product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3083681152913": {
+            "category": "en:canned-legumes",
+            "reason": "Borlotti beans are a legume product; pflanzliche-lebensmittel-und-getränke is a non-constraining plant-based foods bucket.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3083681178029": {
+            "category": "en:vegetable-patties",
+            "reason": "Galettes (vegetable patties with carrot, potato and emmental) are a finished formed food, not simply prepared/processed frozen vegetables.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3083681178050": {
+            "category": "en:vegetable-patties",
+            "reason": "Galettes (broccoli, spinach and emmental patties) are a finished formed food, not simply prepared/processed frozen vegetables.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3083681183665": {
+            "category": "en:gnocchi",
+            "reason": "Gnocchi is a pasta/dumpling product, not a prepared/processed frozen vegetable.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3234750022112": {
+            "category": "en:dried-tomatoes",
+            "reason": "The product is a dried tomato cream/paste, better filed under dried tomatoes than the vague dried-vegetables tag.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3240931545264": {
+            "category": "en:stuffed-pastas",
+            "reason": "The filedUnder tag 'en:plats-à-base-de-pâtes' is a non-English mixed tag; the product is stuffed pasta (girasoli), best filed under en:stuffed-pastas.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3242271001837": {
+            "category": "en:pasta-salads",
+            "reason": "This is a pasta salad product, not a refrigerated dough-based meal.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3242271003305": {
+            "category": "en:prepared-salads",
+            "reason": "Asian salad with beef teriyaki is a prepared salad, not a refrigerated dough-based meal.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3242274703059": {
+            "category": "en:pasta-salads",
+            "reason": "Pasta salad with chicken is a pasta salad, not a generic refrigerated dough-based meal.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3245390157911": {
+            "category": "en:bolognese-lasagne",
+            "reason": "The filedUnder tag is a recall/administrative tag about horse-meat batches, not a food category; the product is bolognese lasagne.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3245411819668": {
+            "category": "en:egg-pastas",
+            "reason": "The filedUnder tag 'fr:labeled-products' is a non-constraining label tag; the product is Alsace egg pasta nests.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3245412847059": {
+            "category": "en:fresh-eggs",
+            "reason": "The filedUnder tag 'fr:produits-labellisés' is a non-constraining label tag; the product is fresh eggs.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3245413730169": {
+            "category": "en:bouillon-cubes",
+            "reason": "The filedUnder tag fr:fumets-de-poisson is correct in meaning but the product also appears under en:Groceries which is non-constraining; however the actual filedUnder is the fish fumet tag which is correct — marking correct.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3250391993703": {
+            "category": "en:cooked-ham-of-superior-quality",
+            "reason": "The product is a superior cooked ham, but it is filed under a category for cooked shoulder and roast pork.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3250392058296": {
+            "category": "en:cooked-salami",
+            "reason": "The product is filed under white sausages but its categories indicate it is a cooked salami/sliceable cooked sausage.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3250392108656": {
+            "category": "en:tortillas",
+            "reason": "The product is wheat and corn tortillas but is filed under a generic plant-based foods category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3250392215453": {
+            "category": "en:orange-soft-drinks",
+            "reason": "The product is an orange soda but is filed under a category for flavoured waters rather than fruit carbonated soft drinks.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3250392285012": {
+            "category": "en:sweetened-beverages",
+            "reason": "The product is a lemon-lime flavoured drink but is filed under a non-constraining numeric tag (fr:5g-100ml).",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3250392550110": {
+            "category": "en:cheeses",
+            "reason": "Ricotta is a fresh dairy product, not a fermented cheese; the product's own categories list en:cheeses which is more appropriate.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3250392728267": {
+            "category": "en:ice-creams",
+            "reason": "The caramel ice cream tub is an ice cream product, but fr:vrac-glace-gourmand is a non-constraining store/label bucket.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3250392868710": {
+            "category": "en:cheeses",
+            "reason": "Ossau-Iraty is a pressed sheep's milk cheese, not a tomme; fr:tomme-a-pate-pressee is the wrong specific cheese type.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3250393114014": {
+            "category": "en:sodas",
+            "reason": "fr:5g-100ml is a non-constraining nutrient-level tag, not a food category; tonic water belongs under a beverage category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3250393420559": {
+            "category": "en:butters",
+            "reason": "This is an unsalted butter but is filed under fr:desserts-frais-non-laitiers-sans-chocolat, which is a completely different food category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3250393431937": {
+            "category": "en:flavored-waters",
+            "reason": "This is a flavoured functional water, not an energy drink; it is miscategorized under fr:eaux-aromatisees-a-teneur-en-sucres->-2 which is actually appropriate — however it is also listed under en:energy-drinks which is wrong, but the filed…",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3250393434679": {
+            "category": "en:prawns",
+            "reason": "Peeled gambas are raw/prepared crustaceans, not a cooked seafood dish; fr:poissons-et-ou-fruits-de-mer-cuisinés implies a cooked prepared meal.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3250393457128": {
+            "category": "en:sodas",
+            "reason": "Ginger beer is a flavoured soft drink/soda, not a fruit-based beverage; fr:boissons-aux-fruits-gazeuses is for fruit drinks specifically.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3256226007973": {
+            "category": "en:cooking-helpers",
+            "reason": "Ground roasted hazelnuts are a nut-based ingredient, not a sugary cooking helper like sugar or caramel.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3256227454103": {
+            "category": "en:chocolate-eggs",
+            "reason": "This is a chocolate egg product; en:easter-eggs is a broader event tag but en:chocolate-eggs better describes the food form.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3256227461996": {
+            "category": "en:breaded-fish",
+            "reason": "The product is a meunière-style breaded fish fillet, not simply a raw common dab fish.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3256228338570": {
+            "category": "en:nuts",
+            "reason": "Product is a mixed seed/nut blend, not specifically peanuts.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3256228938756": {
+            "category": "en:chocolates",
+            "reason": "Mendiants are chocolate confections with toppings, not chocolate bars in bar form.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3256229032866": {
+            "category": "en:rice-vermicelli",
+            "reason": "Rice noodles are a pasta/noodle product, not an Asian products catch-all category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3256549998606": {
+            "category": "en:viennoiseries",
+            "reason": "Pitch is a brioche/viennoiserie product, not a biscuit; en:biscuits-and-crackers is the wrong form category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3257980084156": {
+            "category": "en:canned-meat-raviolis-in-tomato-sauce",
+            "reason": "The product's own category list contains the more accurate en:canned-meat-raviolis-in-tomato-sauce rather than the filed tag.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3305017000201": {
+            "category": "en:crepes",
+            "reason": "These are galettes (buckwheat crepes) with apples, not plain wheat crepes; the broader crepes tag fits better than fr:crepes-de-froment which implies plain wheat crepes.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3321950013115": {
+            "category": "en:meals-with-veal-meat",
+            "reason": "Ventre de veau is a veal dish, not a beef dish; the veal category appears in its own tags.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3329480000650": {
+            "category": "en:whole-durum-wheat-pasta",
+            "reason": "The af:fusilli tag is a language-code artifact (Afrikaans), not a standard OFF category; the product's own tags provide a better fit.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3329757005494": {
+            "category": "en:cereal-bars",
+            "reason": "en:bars is a non-constraining bucket; cereal bars should be filed under a more specific food category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3347431923315": {
+            "category": "en:cereal-flakes",
+            "reason": "The product is spelt flakes, not corn flakes; it should be under the broader cereal-flakes category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3350031908910": {
+            "category": "en:fruit-jams",
+            "reason": "Rhubarb-raspberry is a fruit jam (rhubarb jams appear in fruit-jams in the category list), not a vegetable jam.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3350033436275": {
+            "category": "en:fruit-jams",
+            "reason": "Rhubarb jam is typically classified as a fruit jam; en:vegetable-jams is a less appropriate category for rhubarb.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3416958111212": {
+            "category": "en:meals-with-meat",
+            "reason": "Potée savoyarde is a complete stew/meal with sausages and vegetables, not simply a sausage product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3421371521319": {
+            "category": "en:chocolates",
+            "reason": "nl:chocolade is a non-constraining language-prefixed tag equivalent to 'chocolate'; product name suggests a chocolate confection and needs a proper en: category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3422440006973": {
+            "category": "en:lentil-dishes",
+            "reason": "Dahl de lentilles corail is a lentil dish, not a vegetable soup; en:reheatable-vegetable-soups is the wrong food form.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3423183283409": {
+            "category": "en:caramels",
+            "reason": "Pomme caramel beurre salé bio is a salted butter caramel apple product, not a fruit jam or apple jam.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3502110122926": {
+            "category": "en:diet-cola-soft-drink",
+            "reason": "Pepsi Max is a diet cola soft drink, not a concentrated beverage.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3502490016204": {
+            "category": "en:marzipan",
+            "reason": "The product is chocolate-covered marzipan/almond paste, not simply chocolate-coated almonds (which are whole nuts).",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3515890505162": {
+            "category": "en:bacon",
+            "reason": "Lard fumé is smoked bacon/pork belly, not pork fat; bacon appears in its own category list.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3523230055291": {
+            "category": "en:goat-cheeses",
+            "reason": "Product is goat cheeses wrapped in smoked bacon, not a pork fat product; should be under goat-cheeses.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3531150000246": {
+            "category": "en:raw-puff-pastry",
+            "reason": "Product is a gluten-free puff pastry dough, not a generic sans-gluten category; should be under raw-puff-pastry.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3531150000383": {
+            "category": "en:raw-puff-pastry",
+            "reason": "Product is a puff pastry dough filed under a dietary label tag (végétarien), not a food category.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3559500000432": {
+            "category": "en:meals-with-meat",
+            "reason": "Creole cassoulet is a meat meal, not a wheat/grain ingredient; filed under a non-food grain label tag.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3559500000449": {
+            "category": "en:meals-with-meat",
+            "reason": "Cassoulet créole is a meat-based stew dish, not a wheat/cereal grain product; the fr:blé tag is a non-constraining internal label.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3559500000456": {
+            "category": "en:meals-with-meat",
+            "reason": "Saucisses lentilles is a sausage and lentil dish, not a wheat/cereal grain product; the fr:blé tag is a non-constraining internal label.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3559500000463": {
+            "category": "en:meals-with-meat",
+            "reason": "Saucisses lentilles is a sausage and lentil dish, not a wheat/cereal grain product; the fr:blé tag is a non-constraining internal label.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3559500001422": {
+            "category": "en:meals-with-meat",
+            "reason": "Voemes naturel appears to be a prepared meat meal, not a wheat/cereal grain product; the fr:blé tag is a non-constraining internal label.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3559502000058": {
+            "category": "en:sausages-with-lentils",
+            "reason": "Lentilles aux saucisses créoles is a sausage-lentil dish, not a wheat/cereal grain product; the fr:blé tag is a non-constraining internal label.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3559502000065": {
+            "category": "en:sausages-with-lentils",
+            "reason": "Lentilles aux saucisses créoles is a sausage-lentil dish, not a wheat/cereal grain product; the fr:blé tag is a non-constraining internal label.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3559504000551": {
+            "category": "en:cakes",
+            "reason": "Gâteau à la noix de coco is a finished coconut cake, not a culinary aid or pastry preparation mix.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3560070198207": {
+            "category": "en:dry-pastas",
+            "reason": "Étoiles et Lunes is a dry pasta product, not a licensed-products category (non-constraining bucket).",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3560070349890": {
+            "category": "en:roquefort-cheeses",
+            "reason": "Roquefort AOP is a cheese product filed under a non-constraining label/branding tag.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0631656717426": {
+            "category": null,
+            "reason": "Pre-workout explosion is a bodybuilding/sports supplement, not a food.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0052000068146": {
+            "category": null,
+            "reason": "Muscle Milk high protein shake is a dietary/bodybuilding supplement product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0850021920678": {
+            "category": null,
+            "reason": "Turmeric Enhanced Formula by Youtheory is a dietary supplement, not a food.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0733739004666": {
+            "category": null,
+            "reason": "Vitamina B-12 is a dietary supplement, not a food.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0074312528057": {
+            "category": null,
+            "reason": "B-12 1000 Mcg is a vitamin supplement, not a food product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0810182792101": {
+            "category": null,
+            "reason": "Whey protein powder is a bodybuilding/nutritional supplement, not a food product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0033200005469": {
+            "category": null,
+            "reason": "Juniper Berry Deodorant is a personal care/cosmetic product, not food.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0070501060902": {
+            "category": null,
+            "reason": "Deep Clean Facial Cleanser is a cosmetic skincare product, not food.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "0305213091006": {
+            "category": null,
+            "reason": "Vaseline intensive care is a cosmetic/skin care product, not a food.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3160920671760": {
+            "category": null,
+            "reason": "Sommeil 3en1 by Juvamine is a sleep supplement (complement alimentaire), not a food product.",
+            "date": "2026-12-02",
+            "confidence": "inferred"
+        },
+        "3456300004977": {
+            "category": null,
+            "reason": "'Bien être du foie' is a liver health supplement product, not a standard vegetable juice.','nonFoodKind':'supplement",
+            "date": "2026-12-02",
             "confidence": "inferred"
         }
     }
